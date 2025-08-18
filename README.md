@@ -19,29 +19,6 @@ Uma API RESTful simples, desenvolvida em Java com Spring Boot, para gerenciar o 
 -   **Lombok**
 -   **H2 Database** (Banco de dados em memória para desenvolvimento)
 
-## ⚙️ Como Executar o Projeto
-
-1.  **Clone o repositório:**
-    ```bash
-    git clone <URL-DO-SEU-REPOSITORIO>
-    ```
-
-2.  **Navegue até o diretório do projeto:**
-    ```bash
-    cd cadastro-usuario
-    ```
-
-3.  **Execute a aplicação:**
-    -   Se estiver usando o Gradle Wrapper (recomendado):
-        ```bash
-        ./gradlew bootRun
-        ```
-    -   Se estiver usando o Maven Wrapper:
-        ```bash
-        ./mvnw spring-boot:run
-        ```
-
-4.  A API estará disponível em `http://localhost:8080`.
 
 ## Endpoints da API
 
